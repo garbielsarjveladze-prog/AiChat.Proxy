@@ -6,7 +6,7 @@ const http  = require("http");
 const https = require("https");
 
 const PORT    = process.env.PORT || 3000;
-const API_KEY = process.env.API_KEY || "YOUR_GEMINI_KEY_HERE";
+const API_KEY = process.env.API_KEY || "AIzaSyAmaM9sJXlSJmV6WpEjpI_BXOIXSNGmnzU";
 
 const BAD_WORDS = [
   "fuck","shit","bitch","ass","damn","crap","piss","cock","dick","pussy",
